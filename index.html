@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <style>
+        body{
+            font-family: Arial;
+            background: linear-gradient(to right, #dbeafe, #eff6ff);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .login-box{
+            background:white;
+            padding:30px;
+            width:300px;
+            border-radius:20px;
+            box-shadow:0 0 10px gray;
+            text-align:center;
+        }
+
+        h1{
+            color:#1e3a8a;
+        }
+
+        input{
+            width:90%;
+            padding:10px;
+            margin:10px;
+            border:none;
+            border-radius:10px;
+            background:#f3f4f6;
+        }
+
+        .buttons{
+            margin-top:15px;
+        }
+
+        button{
+            padding:10px 20px;
+            border:none;
+            border-radius:20px;
+            cursor:pointer;
+            margin:5px;
+        }
+
+        .login{
+            background:#3b82f6;
+            color:white;
+        }
+
+        .cancel{
+            background:#d1d5db;
+        }
+
+        a{
+            display:block;
+            margin-top:15px;
+            font-size:13px;
+            color:gray;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <h1>Login</h1>
+
+    <input type="text" id="user" placeholder="Username">
+
+    <input type="password" id="pass" placeholder="Password">
+
+    <div>
+        <input type="checkbox" id="stay">
+        <label>Stay logged in</label>
+    </div>
+
+    <div class="buttons">
+        <button class="login" onclick="login()">Login</button>
+        <button class="cancel" onclick="clearForm()">Cancel</button>
+    </div>
+
+    <a href="#">Forgot username/password?</a>
+</div>
+
+<script>
+function login(){
+    let username = document.getElementById("user").value;
+    let password = document.getElementById("pass").value;
+
+    if(username=="student" && password=="1234"){
+        alert("Login successful!");
+        window.location.href="notebooks.html";
+    } else {
+        alert("Wrong username or password.");
+    }
+}
+
+function clearForm(){
+    document.getElementById("user").value="";
+    document.getElementById("pass").value="";
+}
+</script>
+
+</body>
+</html>

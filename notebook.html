@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Virtual Notebooks</title>
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+            display:flex;
+            background:#f1f5f9;
+        }
+
+        .sidebar{
+            width:200px;
+            height:100vh;
+            background:#1e293b;
+            color:white;
+            padding:20px;
+        }
+
+        .sidebar h2{
+            text-align:center;
+        }
+
+        .sidebar p{
+            padding:10px;
+            cursor:pointer;
+            border-radius:10px;
+        }
+
+        .sidebar p:hover{
+            background:#334155;
+        }
+
+        .main{
+            flex:1;
+            padding:30px;
+        }
+
+        .subjects{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:20px;
+        }
+
+        .card{
+            height:150px;
+            border-radius:15px;
+            padding:20px;
+            color:white;
+            font-size:22px;
+            font-weight:bold;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            cursor:pointer;
+        }
+
+        .filipino{background:#ef4444;}
+        .english{background:#3b82f6;}
+        .math{background:#10b981;}
+        .science{background:#f59e0b;}
+        .social{background:#8b5cf6;}
+        .values{background:#ec4899;}
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>NOTEBOOKS</h2>
+    <p>Dashboard</p>
+    <p>Virtual Notebooks</p>
+    <p>Tasks</p>
+    <p>Profile</p>
+    <p onclick="logout()">Logout</p>
+</div>
+
+<div class="main">
+    <h1>Select a Subject</h1>
+
+    <div class="subjects">
+        <div class="card filipino">Filipino</div>
+        <div class="card english">English</div>
+        <div class="card math">Math</div>
+        <div class="card science">Science</div>
+        <div class="card social">Social Studies</div>
+        <div class="card values">Values Education</div>
+    </div>
+</div>
+
+<script>
+function logout(){
+    alert("Logged out.");
+    window.location.href="index.html";
+}
+</script>
+
+</body>
+</html>
